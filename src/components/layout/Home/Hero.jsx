@@ -125,7 +125,7 @@ const Hero = () => {
             w-[250px]
             sm:w-[320px]
             md:w-[420px]
-            lg:w-[520px]
+            lg:w-[480px]
             drop-shadow-[0_40px_80px_rgba(0,0,0,.25)]
           "
         />
