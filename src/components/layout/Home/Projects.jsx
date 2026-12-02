@@ -1,3 +1,4 @@
+
 import React from "react";
 import ProjectCard from "./ProjectCard";
 
@@ -6,11 +7,12 @@ const projects = [
     category: "Travel Website",
     title: "Ace Travels",
     description:
-      "A premium travel agency website designed and developed using React and Tailwind CSS with responsive layouts, SEO optimization, inquiry forms and a modern user experience.",
+      "Designed and developed a modern travel agency website with responsive layouts, seamless navigation, corporate booking inquiries and an engaging user experience.",
 
     technologies: [
       "React",
-      "Tailwind",
+      "Tailwind CSS",
+      "React Router",
       "Netlify"
     ],
 
@@ -23,7 +25,7 @@ const projects = [
     category: "Business Website",
     title: "Paramount Import Export",
     description:
-      "Developed a responsive Wix website for an industrial manufacturer with CMS integration, SEO optimization, product pages and improved online presence.",
+      "Developed a responsive business website for an industrial manufacturer, featuring product pages, CMS integration, SEO optimization and improved digital visibility.",
 
     technologies: [
       "Wix",
@@ -40,17 +42,36 @@ const projects = [
     category: "Shopify Store",
     title: "Tangyzone",
     description:
-      "Designed and developed an ecommerce website on Shopify with premium UI, optimized collections, responsive layouts and conversion-focused shopping experience.",
+      "Designed an e-commerce storefront with a refined shopping experience, optimized product collections, responsive layouts and a consistent visual identity.",
 
     technologies: [
       "Shopify",
       "Liquid",
-      "Responsive"
+      "Responsive Design"
     ],
 
     image: "/projects/Tangyzone_Project.webp",
 
     live: "#",
+  },
+
+  {
+    category: "AI-Powered Web Application",
+    title: "Cognify AI",
+    description:
+      "An AI-powered knowledge and support platform built using Retrieval-Augmented Generation (RAG). Features semantic search, contextual AI responses, conversation history and JWT-based authentication.",
+
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "Spring AI",
+      "React",
+      "PostgreSQL"
+    ],
+
+    image: "/projects/Cognify.png",
+
+    live: "https://github.com/venkatesh-afk/Cognify-AI",
   },
 ];
 
@@ -72,7 +93,7 @@ const Projects = () => {
 
           {projects.map((project, index) => (
             <ProjectCard
-              key={index}
+              key={project.title}
               project={project}
             />
           ))}

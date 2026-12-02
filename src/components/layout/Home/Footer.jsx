@@ -121,7 +121,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
 
           <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} Venkatesh Swamy.
+            © {new Date().getFullYear()} MadeByVenkatesh.
             All rights reserved.
           </p>
 

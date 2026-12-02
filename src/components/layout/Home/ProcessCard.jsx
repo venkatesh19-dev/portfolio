@@ -1,3 +1,4 @@
+
 import React from "react";
 
 const ProcessCard = ({
@@ -17,39 +18,34 @@ const ProcessCard = ({
       }}
     >
       {/* Background Icon */}
-
       <Icon
-        className="
-          absolute
-          right-10
-          top-8
-          w-48
-          h-48
-          text-white/5
-        "
+        className="absolute right-10 top-8 w-48 h-48 text-white/5"
+        strokeWidth={1.5}
       />
 
-      <div className="relative z-10 h-full p-10 md:p-14 flex flex-col justify-between">
+      <div className="relative z-10 h-full p-6 sm:p-10 md:p-14 flex flex-col justify-between">
 
         {/* Top */}
-
         <div>
-
           <div className="flex items-center gap-5">
 
-            <div className="w-14 h-14 rounded-2xl bg-accent flex items-center justify-center">
+            {/* Fixed Icon Container */}
+            <div className="w-14 h-14 min-w-14 shrink-0 rounded-2xl bg-accent flex items-center justify-center">
 
-              <Icon className="w-7 h-7 text-primary" />
+              <Icon
+                className="w-7 h-7 shrink-0"
+                strokeWidth={2}
+              />
 
             </div>
 
-            <div>
+            <div className="min-w-0">
 
               <p className="text-accent tracking-[4px] text-sm">
                 STEP {step}
               </p>
 
-              <h2 className="text-5xl md:text-6xl font-black text-white mt-2">
+              <h2 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mt-2">
                 {title}
               </h2>
 
@@ -57,17 +53,16 @@ const ProcessCard = ({
 
           </div>
 
-          <p className="text-2xl text-gray-200 mt-8">
+          <p className="text-xl sm:text-2xl text-gray-200 mt-8">
             {subtitle}
           </p>
 
         </div>
 
         {/* Bottom */}
-
         <div className="max-w-2xl">
 
-          <p className="text-gray-400 text-lg leading-8">
+          <p className="text-gray-400 text-base sm:text-lg leading-8">
             {description}
           </p>
 

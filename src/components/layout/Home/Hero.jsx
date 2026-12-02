@@ -61,10 +61,7 @@ const Hero = () => {
         {/* Paragraph */}
 
         <p className="mt-8 text-primary/70 text-lg md:text-xl leading-9 max-w-3xl">
-          I design and develop premium business websites,
-          Shopify stores, Wix websites and custom web
-          applications that combine performance,
-          beautiful design and user experience.
+          From distinctive business websites to custom digital experiences, I bring together thoughtful design, modern technology and seamless functionality to create websites that make an impression.
         </p>
 
         {/* Buttons */}
